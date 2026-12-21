@@ -35,6 +35,9 @@ avatar:
   img: /img/butterfly-icon.png
   effect: true
 
+# 禁用所有页面的大头图横幅，打开首页直接显示文章列表
+disable_top_img: true
+
 cover:
   index_enable: true
   aside_enable: true
