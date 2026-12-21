@@ -112,6 +112,12 @@ darkmode:
   button: true
   autoChangeMode: 1
 
+# 关闭不蒜子统计，避免第三方接口慢/被拦截导致一直转圈
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+
 search:
   use: local_search
   placeholder: 搜索文章...
