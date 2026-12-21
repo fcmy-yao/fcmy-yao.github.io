@@ -1,0 +1,132 @@
+# --------------------------------------
+# Hexo Butterfly Theme Override Config
+# 仅填写需要覆盖默认主题的选项，便于后续升级维护
+# 完整配置参考: node_modules/hexo-theme-butterfly/_config.yml
+# --------------------------------------
+
+nav:
+  display_title: true
+  display_post_title: true
+  fixed: false
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于: /about/ || fas fa-user
+
+code_blocks:
+  theme: darker
+  macStyle: true
+  height_limit: false
+  word_wrap: false
+  copy: true
+  language: true
+  shrink: false
+  fullpage: false
+
+social:
+  fab fa-github: https://github.com/fcmy-yao || GitHub || '#24292e'
+
+favicon: /img/favicon.ico
+
+avatar:
+  img: /img/butterfly-icon.png
+  effect: true
+
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+
+error_404:
+  enable: true
+  subtitle: '页面未找到'
+  background: /img/error-page.png
+
+subtitle:
+  enable: true
+  effect: true
+  source: false
+  sub:
+    - 记录生活 · 分享技术 · 探索世界
+    - Keep learning, keep sharing.
+
+index_layout: 3
+
+footer:
+  owner:
+    enable: true
+    since: 2026
+  copyright:
+    enable: true
+    version: true
+
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  card_author:
+    enable: true
+    description: 记录生活 · 分享技术 · 探索世界
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Follow Me
+      link: https://github.com/fcmy-yao
+  card_announcement:
+    enable: true
+    content: 欢迎来到我的个人网站！这里记录学习、工作与生活。
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+  card_tags:
+    enable: true
+    limit: 40
+    orderby: random
+  card_archives:
+    enable: true
+    type: monthly
+    format: YYYY年MM月
+    order: -1
+    limit: 8
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    runtime_date: 2026-12-21
+
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: 1
+
+search:
+  use: local_search
+  placeholder: 搜索文章...
+  local_search:
+    preload: false
+    top_n_per_article: 1
+    unescape: false
+    pagination:
+      enable: false
+      hitsPerPage: 8
+
+post_copyright:
+  enable: true
+  decode: false
+  author_href: https://github.com/fcmy-yao
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+# 如需替换封面图或首页头图，取消注释并填入图片 URL 或 /img/xxx.jpg
+# index_img: /img/top.jpg
+# default_top_img: /img/top.jpg
